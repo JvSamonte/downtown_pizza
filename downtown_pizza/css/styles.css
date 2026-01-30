@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f4f4f4;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+fieldset {
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    padding: 15px;
+    border-radius: 5px;
+    
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 15px;
+    align-items: center; 
+}
+
+legend {
+    font-weight: bold;
+    font-size: 1.1em;
+    padding: 0 5px;
+}
+
+label {
+    text-align: right;
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="tel"],
+input[type="number"],
+input[type="datetime-local"],
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    box-sizing: border-box;
+
+.option-group-row {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.option-group-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.option-group-row label, 
+.option-group-wrap label {
+    text-align: left; 
+    font-weight: normal;
+}
+
+.button-row {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-start;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button[type="reset"] {
+    background-color: #999;
+}
+
+input:valid, select:valid {
+    border: 2px solid green;
+}
+
+input:not(:placeholder-shown):invalid {
+    border: 2px solid red;
+}
+
+select:focus:invalid,
+input[type="datetime-local"]:focus:invalid {
+    border: 2px solid red;
+}
+
+aside {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+
+caption {
+    font-weight: bold;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+th, td {
+    padding: 10px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+
+
+tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+@media (max-width: 600px) {
+    main {
+        grid-template-columns: 1fr;
+    }
+
+    fieldset {
+        
+        grid-template-columns: 1fr; 
+    }
+
+    label {
+        text-align: left;
+    }
+}

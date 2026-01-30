@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Downtown Pizza Ordering</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+    <h1>Downtown Pizzeria</h1>
+</header>
+
+<main>
+    <form action="#" method="post">
+        
+        <fieldset>
+            <legend>Customer Information</legend>
+            
+            <label for="fullname">Name:</label>
+            <input type="text" id="fullname" name="fullname" required minlength="2" placeholder="Jane Doe">
+
+            <label for="address">Address:</label>
+            <input type="text" id="address" name="address" required placeholder="123 Maple Dr">
+
+            <label for="phone">Phone:</label>
+            <input type="tel" id="phone" name="phone" required 
+                   pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" 
+                   placeholder="123-456-7890">
+        </fieldset>
+
+        <fieldset>
+            <legend>The Order</legend>
+
+            <label>Crust:</label>
+            <div class="option-group-row">
+                <label><input type="radio" name="crust" value="thin" required> Thin</label>
+                <label><input type="radio" name="crust" value="classic"> Classic</label>
+                <label><input type="radio" name="crust" value="deep"> Deep Dish</label>
+            </div>
+
+            <label>Toppings:</label>
+            <div class="option-group-wrap">
+                <label><input type="checkbox" name="top" value="pep"> Pepperoni</label>
+                <label><input type="checkbox" name="top" value="mush"> Mushroom</label>
+                <label><input type="checkbox" name="top" value="olive"> Olives</label>
+                <label><input type="checkbox" name="top" value="green"> Green Peppers</label>
+                <label><input type="checkbox" name="top" value="xcheese"> Extra Cheese</label>
+            </div>
+
+            <label for="qty">Quantity:</label>
+            <input type="number" id="qty" name="qty" required min="1" max="10" value="1">
+        </fieldset>
+
+        <fieldset>
+            <legend>Delivery & Payment</legend>
+
+            <label for="instructions">Instructions:</label>
+            <textarea id="instructions" name="instructions" rows="3"></textarea>
+
+            <label for="del-time">Date/Time:</label>
+            <input type="datetime-local" id="del-time" name="del-time" required>
+
+            <label for="payment">Payment:</label>
+            <select id="payment" name="payment" required>
+                <option value="">-- Select Method --</option>
+                <option value="cash">Cash</option>
+                <option value="card">Card</option>
+                <option value="debit">Debit</option>
+            </select>
+        </fieldset>
+
+        <div class="button-row">
+            <button type="submit">Place Order</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+
+    <aside>
+        <table>
+            <caption>Order Summary Preview</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Item</th>
+                    <th scope="col">Detail</th>
+                    <th scope="col">Price</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Base Pizza</td>
+                    <td>Large (12"), Thin crust</td>
+                    <td>$16.99</td>
+                </tr>
+                <tr>
+                    <td>Toppings</td>
+                    <td>Mushrooms, Olives, Extra cheese</td>
+                    <td>$4.50</td>
+                </tr>
+                <tr>
+                    <td>Delivery fee</td>
+                    <td>Standard delivery</td>
+                    <td>$3.99</td>
+                </tr>
+                <tr class="total-row">
+                    <th scope="row" colspan="2">Total</th>
+                    <td>$25.48</td>
+                </tr>
+            </tbody>
+        </table>
+    </aside>
+
+</main>
+
+</body>
+</html>
